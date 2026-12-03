@@ -4,16 +4,6 @@
 # img: file in assets/img/papers/ (omit to show a venue tile instead)
 # links: any label -> URL (rendered as buttons)
 
-- key: siddique2026safety
-  type: preprint
-  year: 2026
-  abbr: Preprint
-  title: Inference-Time Safety Alignment for Reinforcement Learning
-  authors:
-  - Umer Siddique
-  - Peilang Li
-  - Yongcan Cao
-  venue: Under review
 - key: li2026spid
   type: preprint
   year: 2026
@@ -104,6 +94,17 @@
   img: info2023-food-delivery.jpg
   links:
     Paper: https://doi.org/10.3390/info14110597
+- key: siddique2026safety
+  type: conference
+  year: 2027
+  abbr: AAAI
+  title: Inference-Time Safety Alignment for Reinforcement Learning
+  authors:
+  - Umer Siddique
+  - Peilang Li
+  - Yongcan Cao
+  venue: AAAI Conference on Artificial Intelligence (AAAI)
+  abstract: 'Safe reinforcement learning (RL) typically incorporates safety constraints during training, making deployed policies difficult to adapt when safety requirements evolve. However, many real-world deployments require adapting policies that have already been trained or certified to new operational safety constraints without retraining them. In this paper, we investigate this novel problem as inference-time safety alignment: aligning pretrained RL policies toward safety without modifying their parameters. Toward this objective, we propose Inference-Time Safety Correction (ITSC), a general framework that first trains a standard RL base policy for reward maximization, then learns a compact safety critic offline from rollouts of the frozen base policy, and finally uses this critic to reshape action selection at deployment. We derive the optimal shaped policy as the closed-form solution of a KL-regularized optimization problem, characterize when shaping improves safety and how critic error affects deployment, and introduce a calibration procedure for selecting deployment parameters under a specified return-loss tolerance. Our approach is algorithm-agnostic and applies to both on-policy and off-policy RL methods. Through extensive experiments on safety navigation and MuJoCo benchmarks, we demonstrate that ITSC substantially reduces safety violations while preserving task performance and remains competitive with safe RL baselines, despite requiring no retraining of the original policy.'
 - key: siddique2026inference
   type: conference
   year: 2026

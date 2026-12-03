@@ -1,5 +1,7 @@
 # Newest first. The home page shows the first `news_limit` items (see _config.yml);
 # /news/ shows everything. `text` may contain HTML.
+- date: "Dec 2026"
+  text: '<a href="/publications/#siddique2026safety">Inference-Time Safety Alignment for RL</a> accepted at AAAI 2027.'
 - date: "Oct 2026"
   text: 'Paper on re-grounding frozen VLAs under actuation shift accepted at the <a href="/publications/#siddique2026vla">CoRL 2026 Workshop on The Science of Physical AI Safety</a>.'
 - date: "Sep 2026"
